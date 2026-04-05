@@ -1,7 +1,9 @@
 [project]
 name = "inky-disp"
 version = "0.1.0"
-description = "Add your description here"
+description = "Wall display using a Pimoroni Inky Impression"
 readme = "README.md"
 requires-python = ">=3.13"
-dependencies = []
+dependencies = [
+    "inky>=2.3.0",
+]
